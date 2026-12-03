@@ -153,40 +153,4 @@ Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
-	GlobalSection(TeamFoundationVersionControl) = preSolution
-		SccNumberOfProjects = 11
-		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
-		SccTeamFoundationServer = http://gamer:8080/tfs/othalamoney
-		SccLocalPath0 = .
-		SccProjectUniqueName1 = Othala.Money.Server\\Othala.Money.Server.vbproj
-		SccProjectName1 = Othala.Money.Server
-		SccLocalPath1 = Othala.Money.Server
-		SccProjectUniqueName2 = ..\\Othala.Money.Library\\Othala.Money.Library\\Othala.Money.Library.vbproj
-		SccProjectName2 = ../Othala.Money.Library/Othala.Money.Library
-		SccLocalPath2 = ..\\Othala.Money.Library\\Othala.Money.Library
-		SccProjectUniqueName3 = ..\\Othala.Money.Interfaces\\Othala.Money.Interfaces\\Othala.Money.Interfaces.vbproj
-		SccProjectName3 = ../Othala.Money.Interfaces/Othala.Money.Interfaces
-		SccLocalPath3 = ..\\Othala.Money.Interfaces\\Othala.Money.Interfaces
-		SccProjectUniqueName4 = ..\\..\\Core\\DataFactory\\DataFactory\\DataFactory.vbproj
-		SccProjectName4 = ../../Core/DataFactory/DataFactory
-		SccLocalPath4 = ..\\..\\Core\\DataFactory\\DataFactory
-		SccProjectUniqueName5 = ..\\..\\Core\\Othala.Common\\Othala.Common\\Othala.Common.vbproj
-		SccProjectName5 = ../../Core/Othala.Common/Othala.Common
-		SccLocalPath5 = ..\\..\\Core\\Othala.Common\\Othala.Common
-		SccProjectUniqueName6 = ..\\..\\Core\\Othala.Core.DataAccess\\Othala.Core.DataAccess\\Othala.Core.DataAccess.vbproj
-		SccProjectName6 = ../../Core/Othala.Core.DataAccess/Othala.Core.DataAccess
-		SccLocalPath6 = ..\\..\\Core\\Othala.Core.DataAccess\\Othala.Core.DataAccess
-		SccProjectUniqueName7 = ..\\..\\Core\\Othala.Core.Interfaces\\Othala.Core.Interfaces\\Othala.Core.Interfaces.vbproj
-		SccProjectName7 = ../../Core/Othala.Core.Interfaces/Othala.Core.Interfaces
-		SccLocalPath7 = ..\\..\\Core\\Othala.Core.Interfaces\\Othala.Core.Interfaces
-		SccProjectUniqueName8 = ..\\..\\Core\\Othala.Core.Library\\Othala.Core.Library\\Othala.Core.Library.vbproj
-		SccProjectName8 = ../../Core/Othala.Core.Library/Othala.Core.Library
-		SccLocalPath8 = ..\\..\\Core\\Othala.Core.Library\\Othala.Core.Library
-		SccProjectUniqueName9 = ..\\..\\Core\\Othala.Core.Validation\\Othala.Core.Validation\\Othala.Core.Validation.vbproj
-		SccProjectName9 = ../../Core/Othala.Core.Validation/Othala.Core.Validation
-		SccLocalPath9 = ..\\..\\Core\\Othala.Core.Validation\\Othala.Core.Validation
-		SccProjectUniqueName10 = Othala.Money.Test\\Othala.Money.Test.vbproj
-		SccProjectName10 = Othala.Money.Test
-		SccLocalPath10 = Othala.Money.Test
-	EndGlobalSection
 EndGlobal

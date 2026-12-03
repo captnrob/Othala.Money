@@ -19,13 +19,4 @@ Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
-	GlobalSection(TeamFoundationVersionControl) = preSolution
-		SccNumberOfProjects = 2
-		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
-		SccTeamFoundationServer = http://gamer:8080/tfs/othalamoney
-		SccLocalPath0 = .
-		SccProjectUniqueName1 = Othala.Money.Interfaces\\Othala.Money.Interfaces.vbproj
-		SccProjectName1 = Othala.Money.Interfaces
-		SccLocalPath1 = Othala.Money.Interfaces
-	EndGlobalSection
 EndGlobal

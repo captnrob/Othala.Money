@@ -1,3 +1,0 @@
-# Local secrets - see the *.example templates
-connectionStrings.config
-appSettings.secrets.config
