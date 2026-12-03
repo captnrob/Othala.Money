@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>Othala.Money.Database</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{ec2b6c1e-d4cc-4c5a-b99e-2125a0fba05a}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql110DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>Othala.Money.Database</RootNamespace>
+    <AssemblyName>Othala.Money.Database</AssemblyName>
+    <ModelCollation>1033,CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+    <DefaultCollation>SQL_Latin1_General_CP1_CI_AS</DefaultCollation>
+    <DefaultFilegroup>PRIMARY</DefaultFilegroup>
+    <GenerateCreateScript>True</GenerateCreateScript>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="dbo\" />
+    <Folder Include="dbo\Tables\" />
+    <Folder Include="dbo\Stored Procedures\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="dbo\Tables\Accounts.sql" />
+    <Build Include="dbo\Tables\Entities.sql" />
+    <Build Include="dbo\Tables\SubscriberAssets.sql" />
+    <Build Include="dbo\Tables\Addresses.sql" />
+    <Build Include="dbo\Tables\LU_SubscriptionLevels.sql" />
+    <Build Include="dbo\Tables\PayrollCalendar.sql" />
+    <Build Include="dbo\Tables\AllocationAccounts.sql" />
+    <Build Include="dbo\Tables\Assets.sql" />
+    <Build Include="dbo\Tables\SystemSettings.sql" />
+    <Build Include="dbo\Tables\AllocationAccountDetail.sql" />
+    <Build Include="dbo\Tables\LU_SecurityQuestions.sql" />
+    <Build Include="dbo\Tables\UserSecurityQuestions.sql" />
+    <Build Include="dbo\Tables\Employees.sql" />
+    <Build Include="dbo\Tables\LU_EntityTypes.sql" />
+    <Build Include="dbo\Tables\LU_TransactionTypes.sql" />
+    <Build Include="dbo\Tables\LU_AccountStatus.sql" />
+    <Build Include="dbo\Tables\TransactionSchedule.sql" />
+    <Build Include="dbo\Tables\LU_ReconcileCodes.sql" />
+    <Build Include="dbo\Tables\LU_UserAccountStatuses.sql" />
+    <Build Include="dbo\Tables\DirectDepositAccountDetail.sql" />
+    <Build Include="dbo\Tables\LU_UserRoles.sql" />
+    <Build Include="dbo\Tables\LU_BaseWageTypes.sql" />
+    <Build Include="dbo\Tables\Users.sql" />
+    <Build Include="dbo\Tables\LU_States.sql" />
+    <Build Include="dbo\Tables\LU_AccountTypes.sql" />
+    <Build Include="dbo\Tables\LU_ScheduleTypes.sql" />
+    <Build Include="dbo\Tables\SubscriberOptions.sql" />
+    <Build Include="dbo\Tables\LU_FilingStatuses.sql" />
+    <Build Include="dbo\Tables\UserOptions.sql" />
+    <Build Include="dbo\Tables\FedTaxTables.sql" />
+    <Build Include="dbo\Tables\DirectDepositAccounts.sql" />
+    <Build Include="dbo\Tables\Budgets.sql" />
+    <Build Include="dbo\Tables\BudgetCategories.sql" />
+    <Build Include="dbo\Tables\Subscribers.sql" />
+    <Build Include="dbo\Tables\BudgetDetail.sql" />
+    <Build Include="dbo\Tables\PayrollAccounts.sql" />
+    <Build Include="dbo\Tables\UserTokens.sql" />
+    <Build Include="dbo\Tables\PayrollAccountDetail.sql" />
+    <Build Include="dbo\Tables\Notes.sql" />
+    <Build Include="dbo\Tables\Employers.sql" />
+    <Build Include="dbo\Tables\AccountDetail.sql" />
+    <Build Include="dbo\Tables\PayrollSchedule.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccountDetail_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccountDetail_Get.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberOption_Get.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberOptions_Get.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccountDetails_Get.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberOption_Create.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberOption_Update.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberOption_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\UserAccountOption_Create.sql" />
+    <Build Include="dbo\Stored Procedures\UserAccountOption_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\UserAccountOption_Get.sql" />
+    <Build Include="dbo\Stored Procedures\UserAccountOption_Update.sql" />
+    <Build Include="dbo\Stored Procedures\UserAccountOptions_Get.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollSchedule_Create.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollSchedule_Update.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollSchedule_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollSchedule_GET.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollSchedules_GET.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberAssets_Get.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberAsset_Get.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberAsset_Create.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberAsset_Update.sql" />
+    <Build Include="dbo\Stored Procedures\SubscriberAsset_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollCalendar_Get.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollCalendarRecord_Get.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollCalendarRecord_Create.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollCalendarRecord_Update.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollCalendarRecord_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Employee_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Employee_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Employee_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Employees_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Employee_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetCategory_Update.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetCategory_Create.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetCategory_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetCategory_Get.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetCategories_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Budgets_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Budget_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Budget_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Budget_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Budget_Update.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetDetail_Update.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetDetail_Create.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetDetail_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetDetail_Get.sql" />
+    <Build Include="dbo\Stored Procedures\BudgetDetails_Get.sql" />
+    <Build Include="dbo\Stored Procedures\UserSecurityQuestion_Update.sql" />
+    <Build Include="dbo\Stored Procedures\UserSecurityQuestion_Create.sql" />
+    <Build Include="dbo\Stored Procedures\UserSecurityQuestion_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\UserSecurityQuestion_Get.sql" />
+    <Build Include="dbo\Stored Procedures\UserSecurityQuestions_Get.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccount_Get.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccounts_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Subscriber_Get.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccount_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Subscriber_Create.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccount_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Subscriber_Update.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccount_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccountDetail_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccountDetail_Get.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccountDetails_Get.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccountDetail_Create.sql" />
+    <Build Include="dbo\Stored Procedures\DirectDepositAccountDetail_Update.sql" />
+    <Build Include="dbo\Stored Procedures\TransactionSchedule_Create.sql" />
+    <Build Include="dbo\Stored Procedures\TransactionSchedule_Update.sql" />
+    <Build Include="dbo\Stored Procedures\TransactionSchedule_Get.sql" />
+    <Build Include="dbo\Stored Procedures\TransactionSchedules_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Address_Create.sql" />
+    <Build Include="dbo\Stored Procedures\TransactionSchedule_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Address_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Address_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Address_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Accounts_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Account_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Account_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Account_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Account_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Lookup_Get_ByName.sql" />
+    <Build Include="dbo\Stored Procedures\AccountDetail_Get.sql" />
+    <Build Include="dbo\Stored Procedures\AccountDetail_Create.sql" />
+    <Build Include="dbo\Stored Procedures\AccountDetail_Update.sql" />
+    <Build Include="dbo\Stored Procedures\AccountDetail_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\AccountDetails_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Subscriber_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\UserToken_Create.sql" />
+    <Build Include="dbo\Stored Procedures\User_Get.sql" />
+    <Build Include="dbo\Stored Procedures\UserToken_Update.sql" />
+    <Build Include="dbo\Stored Procedures\User_Create.sql" />
+    <Build Include="dbo\Stored Procedures\UserToken_Get.sql" />
+    <Build Include="dbo\Stored Procedures\User_Update.sql" />
+    <Build Include="dbo\Stored Procedures\User_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\UserToken_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\User_Authenticate.sql" />
+    <Build Include="dbo\Stored Procedures\User_GetLoginCredentials.sql" />
+    <Build Include="dbo\Stored Procedures\User_SetPasswordHash.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccount_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Employer_Create.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccounts_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Employer_Update.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccount_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Employer_Get.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccount_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Employer_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccount_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Users_Get.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccount_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Note_Create.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccount_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Note_Update.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccount_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Note_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccount_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Note_Get.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccounts_Get.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccountDetail_Create.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccountDetail_Update.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccountDetail_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccountDetail_Get.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccountDetails_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Employers_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Entity_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Entity_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Entity_Update.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccountDetail_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Entity_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\PayrollAccountDetail_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Entities_Get.sql" />
+    <Build Include="dbo\Stored Procedures\TransactionTypes_GetByAccountType.sql" />
+    <Build Include="dbo\Tables\Xref_TransactionTypes_By_AccountType.sql" />
+    <Build Include="dbo\Tables\Xref_TransactionType_Opposites.sql" />
+    <Build Include="dbo\Stored Procedures\TransactionTypes_GetOpposites.sql" />
+    <Build Include="dbo\Tables\LU_AccountGroups.sql" />
+    <Build Include="dbo\Stored Procedures\Account_Validate.sql" />
+    <Build Include="dbo\Stored Procedures\AllocationAccount_Validate.sql" />
+    <Build Include="dbo\Tables\LU_PeriodTypes.sql" />
+    <Build Include="dbo\Tables\Notifications.sql" />
+    <Build Include="dbo\Stored Procedures\Notification_Create.sql" />
+    <Build Include="dbo\Stored Procedures\Notification_Delete.sql" />
+    <Build Include="dbo\Stored Procedures\Notification_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Notification_Update.sql" />
+    <Build Include="dbo\Stored Procedures\Notifications_Get.sql" />
+    <Build Include="dbo\Stored Procedures\Bills_Get.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <RefactorLog Include="Othala.Money.Database.refactorlog" />
+  </ItemGroup>
+</Project>

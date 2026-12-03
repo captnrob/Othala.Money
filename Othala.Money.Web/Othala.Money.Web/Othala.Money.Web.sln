@@ -1,0 +1,112 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Web", "Othala.Money.Web\Othala.Money.Web.vbproj", "{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "DataFactory", "..\..\..\Core\DataFactory\DataFactory\DataFactory.vbproj", "{1B5F86BF-3983-4938-8EB5-85B85A4C7FE9}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Common", "..\..\..\Core\Othala.Common\Othala.Common\Othala.Common.vbproj", "{6385238B-A824-4821-858E-9C0577F0CD61}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Core.DataAccess", "..\..\..\Core\Othala.Core.DataAccess\Othala.Core.DataAccess\Othala.Core.DataAccess.vbproj", "{CB51BDF4-836B-441D-9A41-33F39D301528}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Core.Interfaces", "..\..\..\Core\Othala.Core.Interfaces\Othala.Core.Interfaces\Othala.Core.Interfaces.vbproj", "{D83A8F28-C827-4F70-B6C9-9CDDA914763E}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Core.Library", "..\..\..\Core\Othala.Core.Library\Othala.Core.Library\Othala.Core.Library.vbproj", "{4690D2CB-2BA0-4572-923A-3B546D476FDD}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Core.Validation", "..\..\..\Core\Othala.Core.Validation\Othala.Core.Validation\Othala.Core.Validation.vbproj", "{CEAAB6E0-438C-4BBB-825D-14E6CCEDEF65}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Interfaces", "..\..\Othala.Money.Interfaces\Othala.Money.Interfaces\Othala.Money.Interfaces.vbproj", "{FE5A7103-7F52-4B35-A79D-9490FB7DEFA8}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Library", "..\..\Othala.Money.Library\Othala.Money.Library\Othala.Money.Library.vbproj", "{8D336036-20D9-4714-9C98-93DFB244A165}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Server", "..\..\Othala.Money.Server\Othala.Money.Server\Othala.Money.Server.vbproj", "{1A9949EA-4F7B-48AB-A344-1ED87F867310}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B5F86BF-3983-4938-8EB5-85B85A4C7FE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B5F86BF-3983-4938-8EB5-85B85A4C7FE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B5F86BF-3983-4938-8EB5-85B85A4C7FE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B5F86BF-3983-4938-8EB5-85B85A4C7FE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6385238B-A824-4821-858E-9C0577F0CD61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6385238B-A824-4821-858E-9C0577F0CD61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6385238B-A824-4821-858E-9C0577F0CD61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6385238B-A824-4821-858E-9C0577F0CD61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB51BDF4-836B-441D-9A41-33F39D301528}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB51BDF4-836B-441D-9A41-33F39D301528}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB51BDF4-836B-441D-9A41-33F39D301528}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB51BDF4-836B-441D-9A41-33F39D301528}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D83A8F28-C827-4F70-B6C9-9CDDA914763E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D83A8F28-C827-4F70-B6C9-9CDDA914763E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D83A8F28-C827-4F70-B6C9-9CDDA914763E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D83A8F28-C827-4F70-B6C9-9CDDA914763E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4690D2CB-2BA0-4572-923A-3B546D476FDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4690D2CB-2BA0-4572-923A-3B546D476FDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4690D2CB-2BA0-4572-923A-3B546D476FDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4690D2CB-2BA0-4572-923A-3B546D476FDD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEAAB6E0-438C-4BBB-825D-14E6CCEDEF65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEAAB6E0-438C-4BBB-825D-14E6CCEDEF65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEAAB6E0-438C-4BBB-825D-14E6CCEDEF65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEAAB6E0-438C-4BBB-825D-14E6CCEDEF65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE5A7103-7F52-4B35-A79D-9490FB7DEFA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE5A7103-7F52-4B35-A79D-9490FB7DEFA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE5A7103-7F52-4B35-A79D-9490FB7DEFA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE5A7103-7F52-4B35-A79D-9490FB7DEFA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D336036-20D9-4714-9C98-93DFB244A165}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D336036-20D9-4714-9C98-93DFB244A165}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D336036-20D9-4714-9C98-93DFB244A165}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D336036-20D9-4714-9C98-93DFB244A165}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A9949EA-4F7B-48AB-A344-1ED87F867310}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A9949EA-4F7B-48AB-A344-1ED87F867310}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A9949EA-4F7B-48AB-A344-1ED87F867310}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A9949EA-4F7B-48AB-A344-1ED87F867310}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 11
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://gamer:8080/tfs/othalamoney
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = Othala.Money.Web\\Othala.Money.Web.vbproj
+		SccProjectName1 = Othala.Money.Web
+		SccLocalPath1 = Othala.Money.Web
+		SccProjectUniqueName2 = ..\\..\\..\\Core\\DataFactory\\DataFactory\\DataFactory.vbproj
+		SccProjectName2 = ../../../Core/DataFactory/DataFactory
+		SccLocalPath2 = ..\\..\\..\\Core\\DataFactory\\DataFactory
+		SccProjectUniqueName3 = ..\\..\\..\\Core\\Othala.Common\\Othala.Common\\Othala.Common.vbproj
+		SccProjectName3 = ../../../Core/Othala.Common/Othala.Common
+		SccLocalPath3 = ..\\..\\..\\Core\\Othala.Common\\Othala.Common
+		SccProjectUniqueName4 = ..\\..\\..\\Core\\Othala.Core.DataAccess\\Othala.Core.DataAccess\\Othala.Core.DataAccess.vbproj
+		SccProjectName4 = ../../../Core/Othala.Core.DataAccess/Othala.Core.DataAccess
+		SccLocalPath4 = ..\\..\\..\\Core\\Othala.Core.DataAccess\\Othala.Core.DataAccess
+		SccProjectUniqueName5 = ..\\..\\..\\Core\\Othala.Core.Interfaces\\Othala.Core.Interfaces\\Othala.Core.Interfaces.vbproj
+		SccProjectName5 = ../../../Core/Othala.Core.Interfaces/Othala.Core.Interfaces
+		SccLocalPath5 = ..\\..\\..\\Core\\Othala.Core.Interfaces\\Othala.Core.Interfaces
+		SccProjectUniqueName6 = ..\\..\\..\\Core\\Othala.Core.Library\\Othala.Core.Library\\Othala.Core.Library.vbproj
+		SccProjectName6 = ../../../Core/Othala.Core.Library/Othala.Core.Library
+		SccLocalPath6 = ..\\..\\..\\Core\\Othala.Core.Library\\Othala.Core.Library
+		SccProjectUniqueName7 = ..\\..\\..\\Core\\Othala.Core.Validation\\Othala.Core.Validation\\Othala.Core.Validation.vbproj
+		SccProjectName7 = ../../../Core/Othala.Core.Validation/Othala.Core.Validation
+		SccLocalPath7 = ..\\..\\..\\Core\\Othala.Core.Validation\\Othala.Core.Validation
+		SccProjectUniqueName8 = ..\\..\\Othala.Money.Interfaces\\Othala.Money.Interfaces\\Othala.Money.Interfaces.vbproj
+		SccProjectName8 = ../../Othala.Money.Interfaces/Othala.Money.Interfaces
+		SccLocalPath8 = ..\\..\\Othala.Money.Interfaces\\Othala.Money.Interfaces
+		SccProjectUniqueName9 = ..\\..\\Othala.Money.Library\\Othala.Money.Library\\Othala.Money.Library.vbproj
+		SccProjectName9 = ../../Othala.Money.Library/Othala.Money.Library
+		SccLocalPath9 = ..\\..\\Othala.Money.Library\\Othala.Money.Library
+		SccProjectUniqueName10 = ..\\..\\Othala.Money.Server\\Othala.Money.Server\\Othala.Money.Server.vbproj
+		SccProjectName10 = ../../Othala.Money.Server/Othala.Money.Server
+		SccLocalPath10 = ..\\..\\Othala.Money.Server\\Othala.Money.Server
+	EndGlobalSection
+EndGlobal

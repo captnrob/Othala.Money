@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TEMPLATE. Copy to connectionStrings.config (which is NOT committed) and fill in real values.
+     Web.config loads it via <connectionStrings configSource="connectionStrings.config" />;
+     the site will not start if that file is missing. -->
+<connectionStrings>
+	<add name="ConnectionString" providerName="System.Data.SqlClient"
+		 connectionString="Data Source=.\SQLEXPRESS;Initial Catalog=OthalaMoneyDEV;Integrated Security=False;MultipleActiveResultSets=True;User Id=YOUR_SQL_LOGIN;Password=YOUR_SQL_PASSWORD;" />
+</connectionStrings>

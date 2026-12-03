@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Test", "Othala.Money.Test.vbproj", "{2E272161-21D8-463E-A098-944161F83999}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2E272161-21D8-463E-A098-944161F83999}.Debug|x86.ActiveCfg = Debug|x86
+		{2E272161-21D8-463E-A098-944161F83999}.Debug|x86.Build.0 = Debug|x86
+		{2E272161-21D8-463E-A098-944161F83999}.Release|x86.ActiveCfg = Release|x86
+		{2E272161-21D8-463E-A098-944161F83999}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 2
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://gamer:8080/tfs/othalamoney
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = Othala.Money.Test.vbproj
+		SccLocalPath1 = .
+	EndGlobalSection
+EndGlobal

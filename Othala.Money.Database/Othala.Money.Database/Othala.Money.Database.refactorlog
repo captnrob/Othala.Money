@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="0e7fa308-265c-4de3-8d31-59b8a4b50ad5" ChangeDateTime="01/22/2018 16:03:25">
+    <Property Name="ElementName" Value="[dbo].[Xref_TransactionType_Opposites].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Xref_TransactionType_Opposites]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="TransactionTypeId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="eb627236-67bb-413f-836a-7bac3bbcded2" ChangeDateTime="05/12/2025 17:53:23">
+    <Property Name="ElementName" Value="[dbo].[Notes].[NoteID]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Notes]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="NotificationID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="702dae53-62f5-4512-81ba-88070f66fa19" ChangeDateTime="05/12/2025 17:53:33">
+    <Property Name="ElementName" Value="[dbo].[Notes].[NoteText]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Notes]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="NotificationText" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ffddf6eb-ca73-4f8a-af34-8511081935ac" ChangeDateTime="05/12/2025 18:07:58">
+    <Property Name="ElementName" Value="[dbo].[Notifications].[IX_Notifications_Column]" />
+    <Property Name="ElementType" Value="SqlIndex" />
+    <Property Name="ParentElementName" Value="[dbo].[Notifications]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="[IX_Notifications_Date]" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="6fdf612a-0c82-4ab7-bb67-2b048624c59c" ChangeDateTime="05/14/2025 12:55:43">
+    <Property Name="ElementName" Value="[dbo].[TransactionSchedule].[AllocationAccountId]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[TransactionSchedule]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="CreditAllocationAccountId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e155323b-592f-4c33-a641-825e907b94ad" ChangeDateTime="05/14/2025 12:56:34">
+    <Property Name="ElementName" Value="[dbo].[TransactionSchedule].[BudgetCategoryId]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[TransactionSchedule]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="DebitBudgetCategoryId" />
+  </Operation>
+</Operations>

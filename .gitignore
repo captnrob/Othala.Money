@@ -1,0 +1,45 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+TestResults/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# SQL Server Data Tools caches
+*.dbmdl
+*.jfm
+Import Schema Logs/
+
+# Legacy TFS source control bindings
+*.vssscc
+*.vspscc
+$tf/
+
+# NuGet
+packages/
+*.nupkg
+
+# Secrets / local config (copy the *.example templates)
+connectionStrings.config
+appSettings.secrets.config
+*.secrets.json
+# These two contain DB credentials and are kept local only
+Othala.Money.UI/Othala.Money.UI/App.config
+Othala.Money.Server/Othala.Money.Test/App.config
+
+# Runtime logs and OS junk
+**/App_Data/*.log
+Thumbs.db
+
+# Scratch projects not part of Othala.Money
+ClassLibrary1/
+ClassLibrary2/
