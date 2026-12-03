@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 14
-VisualStudioVersion = 14.0.25420.1
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Web", "Othala.Money.Web\Othala.Money.Web.vbproj", "{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}"
 EndProject
@@ -22,6 +22,8 @@ EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Library", "..\..\Othala.Money.Library\Othala.Money.Library\Othala.Money.Library.vbproj", "{8D336036-20D9-4714-9C98-93DFB244A165}"
 EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Othala.Money.Server", "..\..\Othala.Money.Server\Othala.Money.Server\Othala.Money.Server.vbproj", "{1A9949EA-4F7B-48AB-A344-1ED87F867310}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "Othala.Money.Database", "..\..\Othala.Money.Database\Othala.Money.Database\Othala.Money.Database.sqlproj", "{EC2B6C1E-D4CC-4C5A-B99E-2125A0FBA05A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -69,8 +71,17 @@ Global
 		{1A9949EA-4F7B-48AB-A344-1ED87F867310}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1A9949EA-4F7B-48AB-A344-1ED87F867310}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1A9949EA-4F7B-48AB-A344-1ED87F867310}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC2B6C1E-D4CC-4C5A-B99E-2125A0FBA05A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC2B6C1E-D4CC-4C5A-B99E-2125A0FBA05A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC2B6C1E-D4CC-4C5A-B99E-2125A0FBA05A}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{EC2B6C1E-D4CC-4C5A-B99E-2125A0FBA05A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC2B6C1E-D4CC-4C5A-B99E-2125A0FBA05A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC2B6C1E-D4CC-4C5A-B99E-2125A0FBA05A}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28731536-D9D7-44AB-A7EA-2ED779624677}
 	EndGlobalSection
 EndGlobal
