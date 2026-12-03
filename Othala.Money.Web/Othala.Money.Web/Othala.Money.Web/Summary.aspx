@@ -5,5 +5,5 @@
 	<h2><%: Title %>.</h2>
 	<p>Summary screen widgets go here</p>
 
-	<a href="Account.aspx?accountid=150">Checking</a> 
+	<asp:HyperLink ID="lnkChecking" runat="server" Text="Checking" Visible="false" />
 </asp:Content>

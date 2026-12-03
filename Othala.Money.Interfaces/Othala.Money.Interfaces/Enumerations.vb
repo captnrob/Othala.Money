@@ -15,19 +15,20 @@ Public Enum UserRoles
 	Limited = 4
 	ReadOnlyUser = 5
 End Enum
+''' <summary>Values match dbo.LU_AccountTypes.AccountTypeID.</summary>
 Public Enum AccountTypes
-	Checking = 1
-	CreditCard = 2
-	Loan = 3
-	Investment = 4
-	Utility = 5
-	Personal = 6
-	Savings = 7
-	CD = 8
-	Mortgage = 9
-	Rent = 10
-	Insurance = 11
-	Debt = 12
+	Checking = 100
+	CreditCard = 101
+	Loan = 102
+	Investment = 103
+	Utility = 104
+	Personal = 105
+	Savings = 106
+	CD = 107
+	Mortgage = 108
+	Rent = 109
+	Insurance = 110
+	Debt = 111
 End Enum
 Public Enum EntityTypes
 	Bank = 1
